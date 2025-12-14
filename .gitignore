@@ -1,0 +1,15 @@
+# Virtual environments
+imgEnv/
+pdfimagektu/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated output
+output/images/
+output/text/
+
+# OS files
+.DS_Store
+Thumbs.db
